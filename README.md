@@ -1,4 +1,4 @@
-# IT Security Dashboard
+# IT Security Dashboard (Excel)
 
 An interactive Excel Macro-Enabled Dashboard (`IT_Security_Dashboard.xlsm`) built to analyze enterprise IT network telemetry, system performance, firewall actions, and security threat indicators across departments, operating systems, protocols, and device types.
 
