@@ -1,0 +1,10 @@
+# Excel temporary / lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+~$*.xls
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
